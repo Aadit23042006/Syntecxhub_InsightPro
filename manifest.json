@@ -1,0 +1,10 @@
+{
+  "name": "InsightPro Dashboard Generator — v15",
+  "id": "insightpro-dashboard-generator-v15",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page"
+}

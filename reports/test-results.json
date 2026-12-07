@@ -1,0 +1,2102 @@
+[
+ {
+  "test": "Dashboard loads, no console errors",
+  "viewport": "1440x900 Desktop",
+  "expected": "KPIs render, 0 console errors",
+  "actual": "kpis=4 errors=[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No horizontal overflow",
+  "viewport": "1440x900 Desktop",
+  "expected": "scrollWidth <= viewport",
+  "actual": "scrollWidth=1440",
+  "result": "PASS"
+ },
+ {
+  "test": "No element extends outside viewport",
+  "viewport": "1440x900 Desktop",
+  "expected": "all visible elements within 0..width",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No clipped text",
+  "viewport": "1440x900 Desktop",
+  "expected": "no text element with hidden overflow",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No overlapping cards",
+  "viewport": "1440x900 Desktop",
+  "expected": "sibling cards do not intersect",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts fit inside their cards",
+  "viewport": "1440x900 Desktop",
+  "expected": "svg within card",
+  "actual": "0",
+  "result": "PASS"
+ },
+ {
+  "test": "Text readable (>=11px) and buttons visible",
+  "viewport": "1440x900 Desktop",
+  "expected": "min font 11px; buttons inside viewport",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Quick Insights visible",
+  "viewport": "1440x900 Desktop",
+  "expected": "Quick insights card visible with items",
+  "actual": "3",
+  "result": "PASS"
+ },
+ {
+  "test": "Recent transactions kept as separate section",
+  "viewport": "1440x900 Desktop",
+  "expected": "visible with rows",
+  "actual": "6",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar visible, hamburger hidden",
+  "viewport": "1440x900 Desktop",
+  "expected": "sidebar shown on desktop",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "12-column grid on desktop",
+  "viewport": "1440x900 Desktop",
+  "expected": "12 grid columns",
+  "actual": "82px 82px 82px 82px 82px 82px 82px 82px 82px 82px 82px 82px",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"overview\" has no overflow",
+  "viewport": "1440x900 Desktop",
+  "expected": "no horizontal overflow",
+  "actual": "1440",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"analytics\" has no overflow",
+  "viewport": "1440x900 Desktop",
+  "expected": "no horizontal overflow",
+  "actual": "1440",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"customers\" has no overflow",
+  "viewport": "1440x900 Desktop",
+  "expected": "no horizontal overflow",
+  "actual": "1440",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"products\" has no overflow",
+  "viewport": "1440x900 Desktop",
+  "expected": "no horizontal overflow",
+  "actual": "1440",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"transactions\" has no overflow",
+  "viewport": "1440x900 Desktop",
+  "expected": "no horizontal overflow",
+  "actual": "1440",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"reports\" has no overflow",
+  "viewport": "1440x900 Desktop",
+  "expected": "no horizontal overflow",
+  "actual": "1440",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"settings\" has no overflow",
+  "viewport": "1440x900 Desktop",
+  "expected": "no horizontal overflow",
+  "actual": "1440",
+  "result": "PASS"
+ },
+ {
+  "test": "Filter panel fits viewport; Apply visible",
+  "viewport": "1440x900 Desktop",
+  "expected": "panel within viewport, Apply button visible",
+  "actual": "{'l': 960, 'r': 1440}",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) dashboard",
+  "viewport": "1440x900 Desktop",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) filter dialog",
+  "viewport": "1440x900 Desktop",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during run",
+  "viewport": "1440x900 Desktop",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Dashboard loads, no console errors",
+  "viewport": "1280x800 Laptop",
+  "expected": "KPIs render, 0 console errors",
+  "actual": "kpis=4 errors=[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No horizontal overflow",
+  "viewport": "1280x800 Laptop",
+  "expected": "scrollWidth <= viewport",
+  "actual": "scrollWidth=1280",
+  "result": "PASS"
+ },
+ {
+  "test": "No element extends outside viewport",
+  "viewport": "1280x800 Laptop",
+  "expected": "all visible elements within 0..width",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No clipped text",
+  "viewport": "1280x800 Laptop",
+  "expected": "no text element with hidden overflow",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No overlapping cards",
+  "viewport": "1280x800 Laptop",
+  "expected": "sibling cards do not intersect",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts fit inside their cards",
+  "viewport": "1280x800 Laptop",
+  "expected": "svg within card",
+  "actual": "0",
+  "result": "PASS"
+ },
+ {
+  "test": "Text readable (>=11px) and buttons visible",
+  "viewport": "1280x800 Laptop",
+  "expected": "min font 11px; buttons inside viewport",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Quick Insights visible",
+  "viewport": "1280x800 Laptop",
+  "expected": "Quick insights card visible with items",
+  "actual": "3",
+  "result": "PASS"
+ },
+ {
+  "test": "Recent transactions kept as separate section",
+  "viewport": "1280x800 Laptop",
+  "expected": "visible with rows",
+  "actual": "6",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar visible, hamburger hidden",
+  "viewport": "1280x800 Laptop",
+  "expected": "sidebar shown on desktop",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "12-column grid on desktop",
+  "viewport": "1280x800 Laptop",
+  "expected": "12 grid columns",
+  "actual": "68.6562px 68.6562px 68.6562px 68.6562px 68.6562px 68.6562px 68.6562px 68.6562px 68.6562px 68.6562px 68.6562px 68.6562px",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"overview\" has no overflow",
+  "viewport": "1280x800 Laptop",
+  "expected": "no horizontal overflow",
+  "actual": "1280",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"analytics\" has no overflow",
+  "viewport": "1280x800 Laptop",
+  "expected": "no horizontal overflow",
+  "actual": "1280",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"customers\" has no overflow",
+  "viewport": "1280x800 Laptop",
+  "expected": "no horizontal overflow",
+  "actual": "1280",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"products\" has no overflow",
+  "viewport": "1280x800 Laptop",
+  "expected": "no horizontal overflow",
+  "actual": "1280",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"transactions\" has no overflow",
+  "viewport": "1280x800 Laptop",
+  "expected": "no horizontal overflow",
+  "actual": "1280",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"reports\" has no overflow",
+  "viewport": "1280x800 Laptop",
+  "expected": "no horizontal overflow",
+  "actual": "1280",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"settings\" has no overflow",
+  "viewport": "1280x800 Laptop",
+  "expected": "no horizontal overflow",
+  "actual": "1280",
+  "result": "PASS"
+ },
+ {
+  "test": "Filter panel fits viewport; Apply visible",
+  "viewport": "1280x800 Laptop",
+  "expected": "panel within viewport, Apply button visible",
+  "actual": "{'l': 800, 'r': 1280}",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) dashboard",
+  "viewport": "1280x800 Laptop",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) filter dialog",
+  "viewport": "1280x800 Laptop",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during run",
+  "viewport": "1280x800 Laptop",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Dashboard loads, no console errors",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "KPIs render, 0 console errors",
+  "actual": "kpis=4 errors=[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No horizontal overflow",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "scrollWidth <= viewport",
+  "actual": "scrollWidth=1024",
+  "result": "PASS"
+ },
+ {
+  "test": "No element extends outside viewport",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "all visible elements within 0..width",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No clipped text",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "no text element with hidden overflow",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No overlapping cards",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "sibling cards do not intersect",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts fit inside their cards",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "svg within card",
+  "actual": "0",
+  "result": "PASS"
+ },
+ {
+  "test": "Text readable (>=11px) and buttons visible",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "min font 11px; buttons inside viewport",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Quick Insights visible",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "Quick insights card visible with items",
+  "actual": "3",
+  "result": "PASS"
+ },
+ {
+  "test": "Recent transactions kept as separate section",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "visible with rows",
+  "actual": "6",
+  "result": "PASS"
+ },
+ {
+  "test": "8-column grid",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "8 grid columns",
+  "actual": "108px 108px 108px 108px 108px 108px 108px 108px",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar hidden, hamburger visible",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer opens inside viewport with backdrop",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "drawer width<=vw, backdrop visible, focus in drawer",
+  "actual": "{'l': 0, 'w': 280}",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer: touch targets >= 44px",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "nav links height>=44",
+  "actual": "44",
+  "result": "PASS"
+ },
+ {
+  "test": "Escape closes drawer",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Backdrop click closes drawer",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Close button closes drawer",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer link navigates to mobile/tablet-sized content and closes drawer",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "Analytics shown, drawer closed, no overflow",
+  "actual": "Analytics",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"overview\" has no overflow",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "no horizontal overflow",
+  "actual": "1024",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"analytics\" has no overflow",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "no horizontal overflow",
+  "actual": "1024",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"customers\" has no overflow",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "no horizontal overflow",
+  "actual": "1024",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"products\" has no overflow",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "no horizontal overflow",
+  "actual": "1024",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"transactions\" has no overflow",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "no horizontal overflow",
+  "actual": "1024",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"reports\" has no overflow",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "no horizontal overflow",
+  "actual": "1024",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"settings\" has no overflow",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "no horizontal overflow",
+  "actual": "1024",
+  "result": "PASS"
+ },
+ {
+  "test": "Filter panel fits viewport; Apply visible",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "panel within viewport, Apply button visible",
+  "actual": "{'l': 544, 'r': 1024}",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) dashboard",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) filter dialog",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during run",
+  "viewport": "1024x768 Tablet landscape",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Dashboard loads, no console errors",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "KPIs render, 0 console errors",
+  "actual": "kpis=4 errors=[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No horizontal overflow",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "scrollWidth <= viewport",
+  "actual": "scrollWidth=768",
+  "result": "PASS"
+ },
+ {
+  "test": "No element extends outside viewport",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "all visible elements within 0..width",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No clipped text",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "no text element with hidden overflow",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No overlapping cards",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "sibling cards do not intersect",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts fit inside their cards",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "svg within card",
+  "actual": "0",
+  "result": "PASS"
+ },
+ {
+  "test": "Text readable (>=11px) and buttons visible",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "min font 11px; buttons inside viewport",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Quick Insights visible",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "Quick insights card visible with items",
+  "actual": "3",
+  "result": "PASS"
+ },
+ {
+  "test": "Recent transactions kept as separate section",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "visible with rows",
+  "actual": "6",
+  "result": "PASS"
+ },
+ {
+  "test": "8-column grid",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "8 grid columns",
+  "actual": "76px 76px 76px 76px 76px 76px 76px 76px",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar hidden, hamburger visible",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer opens inside viewport with backdrop",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "drawer width<=vw, backdrop visible, focus in drawer",
+  "actual": "{'l': 0, 'w': 280}",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer: touch targets >= 44px",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "nav links height>=44",
+  "actual": "44",
+  "result": "PASS"
+ },
+ {
+  "test": "Escape closes drawer",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Backdrop click closes drawer",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Close button closes drawer",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer link navigates to mobile/tablet-sized content and closes drawer",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "Analytics shown, drawer closed, no overflow",
+  "actual": "Analytics",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"overview\" has no overflow",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "no horizontal overflow",
+  "actual": "768",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"analytics\" has no overflow",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "no horizontal overflow",
+  "actual": "768",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"customers\" has no overflow",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "no horizontal overflow",
+  "actual": "768",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"products\" has no overflow",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "no horizontal overflow",
+  "actual": "768",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"transactions\" has no overflow",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "no horizontal overflow",
+  "actual": "768",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"reports\" has no overflow",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "no horizontal overflow",
+  "actual": "768",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"settings\" has no overflow",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "no horizontal overflow",
+  "actual": "768",
+  "result": "PASS"
+ },
+ {
+  "test": "Filter panel fits viewport; Apply visible",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "panel within viewport, Apply button visible",
+  "actual": "{'l': 288, 'r': 768}",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) dashboard",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) filter dialog",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during run",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Dashboard loads, no console errors",
+  "viewport": "430x932 Large mobile",
+  "expected": "KPIs render, 0 console errors",
+  "actual": "kpis=4 errors=[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No horizontal overflow",
+  "viewport": "430x932 Large mobile",
+  "expected": "scrollWidth <= viewport",
+  "actual": "scrollWidth=430",
+  "result": "PASS"
+ },
+ {
+  "test": "No element extends outside viewport",
+  "viewport": "430x932 Large mobile",
+  "expected": "all visible elements within 0..width",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No clipped text",
+  "viewport": "430x932 Large mobile",
+  "expected": "no text element with hidden overflow",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No overlapping cards",
+  "viewport": "430x932 Large mobile",
+  "expected": "sibling cards do not intersect",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts fit inside their cards",
+  "viewport": "430x932 Large mobile",
+  "expected": "svg within card",
+  "actual": "0",
+  "result": "PASS"
+ },
+ {
+  "test": "Text readable (>=11px) and buttons visible",
+  "viewport": "430x932 Large mobile",
+  "expected": "min font 11px; buttons inside viewport",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Quick Insights visible",
+  "viewport": "430x932 Large mobile",
+  "expected": "Quick insights card visible with items",
+  "actual": "3",
+  "result": "PASS"
+ },
+ {
+  "test": "Recent transactions kept as separate section",
+  "viewport": "430x932 Large mobile",
+  "expected": "visible with rows",
+  "actual": "6",
+  "result": "PASS"
+ },
+ {
+  "test": "4-column grid",
+  "viewport": "430x932 Large mobile",
+  "expected": "4 grid columns",
+  "actual": "88.5px 88.5px 88.5px 88.5px",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar hidden, hamburger visible",
+  "viewport": "430x932 Large mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer opens inside viewport with backdrop",
+  "viewport": "430x932 Large mobile",
+  "expected": "drawer width<=vw, backdrop visible, focus in drawer",
+  "actual": "{'l': 0, 'w': 280}",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer: touch targets >= 44px",
+  "viewport": "430x932 Large mobile",
+  "expected": "nav links height>=44",
+  "actual": "44",
+  "result": "PASS"
+ },
+ {
+  "test": "Escape closes drawer",
+  "viewport": "430x932 Large mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Backdrop click closes drawer",
+  "viewport": "430x932 Large mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Close button closes drawer",
+  "viewport": "430x932 Large mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer link navigates to mobile/tablet-sized content and closes drawer",
+  "viewport": "430x932 Large mobile",
+  "expected": "Analytics shown, drawer closed, no overflow",
+  "actual": "Analytics",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"overview\" has no overflow",
+  "viewport": "430x932 Large mobile",
+  "expected": "no horizontal overflow",
+  "actual": "430",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"analytics\" has no overflow",
+  "viewport": "430x932 Large mobile",
+  "expected": "no horizontal overflow",
+  "actual": "430",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"customers\" has no overflow",
+  "viewport": "430x932 Large mobile",
+  "expected": "no horizontal overflow",
+  "actual": "430",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"products\" has no overflow",
+  "viewport": "430x932 Large mobile",
+  "expected": "no horizontal overflow",
+  "actual": "430",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"transactions\" has no overflow",
+  "viewport": "430x932 Large mobile",
+  "expected": "no horizontal overflow",
+  "actual": "430",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"reports\" has no overflow",
+  "viewport": "430x932 Large mobile",
+  "expected": "no horizontal overflow",
+  "actual": "430",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"settings\" has no overflow",
+  "viewport": "430x932 Large mobile",
+  "expected": "no horizontal overflow",
+  "actual": "430",
+  "result": "PASS"
+ },
+ {
+  "test": "Filter panel fits viewport; Apply visible",
+  "viewport": "430x932 Large mobile",
+  "expected": "panel within viewport, Apply button visible",
+  "actual": "{'l': 0, 'r': 430}",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) dashboard",
+  "viewport": "430x932 Large mobile",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) filter dialog",
+  "viewport": "430x932 Large mobile",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during run",
+  "viewport": "430x932 Large mobile",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Dashboard loads, no console errors",
+  "viewport": "390x844 Standard mobile",
+  "expected": "KPIs render, 0 console errors",
+  "actual": "kpis=4 errors=[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No horizontal overflow",
+  "viewport": "390x844 Standard mobile",
+  "expected": "scrollWidth <= viewport",
+  "actual": "scrollWidth=390",
+  "result": "PASS"
+ },
+ {
+  "test": "No element extends outside viewport",
+  "viewport": "390x844 Standard mobile",
+  "expected": "all visible elements within 0..width",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No clipped text",
+  "viewport": "390x844 Standard mobile",
+  "expected": "no text element with hidden overflow",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No overlapping cards",
+  "viewport": "390x844 Standard mobile",
+  "expected": "sibling cards do not intersect",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts fit inside their cards",
+  "viewport": "390x844 Standard mobile",
+  "expected": "svg within card",
+  "actual": "0",
+  "result": "PASS"
+ },
+ {
+  "test": "Text readable (>=11px) and buttons visible",
+  "viewport": "390x844 Standard mobile",
+  "expected": "min font 11px; buttons inside viewport",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Quick Insights visible",
+  "viewport": "390x844 Standard mobile",
+  "expected": "Quick insights card visible with items",
+  "actual": "3",
+  "result": "PASS"
+ },
+ {
+  "test": "Recent transactions kept as separate section",
+  "viewport": "390x844 Standard mobile",
+  "expected": "visible with rows",
+  "actual": "6",
+  "result": "PASS"
+ },
+ {
+  "test": "4-column grid",
+  "viewport": "390x844 Standard mobile",
+  "expected": "4 grid columns",
+  "actual": "78.5px 78.5px 78.5px 78.5px",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar hidden, hamburger visible",
+  "viewport": "390x844 Standard mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer opens inside viewport with backdrop",
+  "viewport": "390x844 Standard mobile",
+  "expected": "drawer width<=vw, backdrop visible, focus in drawer",
+  "actual": "{'l': 0, 'w': 280}",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer: touch targets >= 44px",
+  "viewport": "390x844 Standard mobile",
+  "expected": "nav links height>=44",
+  "actual": "44",
+  "result": "PASS"
+ },
+ {
+  "test": "Escape closes drawer",
+  "viewport": "390x844 Standard mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Backdrop click closes drawer",
+  "viewport": "390x844 Standard mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Close button closes drawer",
+  "viewport": "390x844 Standard mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer link navigates to mobile/tablet-sized content and closes drawer",
+  "viewport": "390x844 Standard mobile",
+  "expected": "Analytics shown, drawer closed, no overflow",
+  "actual": "Analytics",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"overview\" has no overflow",
+  "viewport": "390x844 Standard mobile",
+  "expected": "no horizontal overflow",
+  "actual": "390",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"analytics\" has no overflow",
+  "viewport": "390x844 Standard mobile",
+  "expected": "no horizontal overflow",
+  "actual": "390",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"customers\" has no overflow",
+  "viewport": "390x844 Standard mobile",
+  "expected": "no horizontal overflow",
+  "actual": "390",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"products\" has no overflow",
+  "viewport": "390x844 Standard mobile",
+  "expected": "no horizontal overflow",
+  "actual": "390",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"transactions\" has no overflow",
+  "viewport": "390x844 Standard mobile",
+  "expected": "no horizontal overflow",
+  "actual": "390",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"reports\" has no overflow",
+  "viewport": "390x844 Standard mobile",
+  "expected": "no horizontal overflow",
+  "actual": "390",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"settings\" has no overflow",
+  "viewport": "390x844 Standard mobile",
+  "expected": "no horizontal overflow",
+  "actual": "390",
+  "result": "PASS"
+ },
+ {
+  "test": "Filter panel fits viewport; Apply visible",
+  "viewport": "390x844 Standard mobile",
+  "expected": "panel within viewport, Apply button visible",
+  "actual": "{'l': 0, 'r': 390}",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) dashboard",
+  "viewport": "390x844 Standard mobile",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) filter dialog",
+  "viewport": "390x844 Standard mobile",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during run",
+  "viewport": "390x844 Standard mobile",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Dashboard loads, no console errors",
+  "viewport": "375x812 Small mobile",
+  "expected": "KPIs render, 0 console errors",
+  "actual": "kpis=4 errors=[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No horizontal overflow",
+  "viewport": "375x812 Small mobile",
+  "expected": "scrollWidth <= viewport",
+  "actual": "scrollWidth=375",
+  "result": "PASS"
+ },
+ {
+  "test": "No element extends outside viewport",
+  "viewport": "375x812 Small mobile",
+  "expected": "all visible elements within 0..width",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No clipped text",
+  "viewport": "375x812 Small mobile",
+  "expected": "no text element with hidden overflow",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No overlapping cards",
+  "viewport": "375x812 Small mobile",
+  "expected": "sibling cards do not intersect",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts fit inside their cards",
+  "viewport": "375x812 Small mobile",
+  "expected": "svg within card",
+  "actual": "0",
+  "result": "PASS"
+ },
+ {
+  "test": "Text readable (>=11px) and buttons visible",
+  "viewport": "375x812 Small mobile",
+  "expected": "min font 11px; buttons inside viewport",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Quick Insights visible",
+  "viewport": "375x812 Small mobile",
+  "expected": "Quick insights card visible with items",
+  "actual": "3",
+  "result": "PASS"
+ },
+ {
+  "test": "Recent transactions kept as separate section",
+  "viewport": "375x812 Small mobile",
+  "expected": "visible with rows",
+  "actual": "6",
+  "result": "PASS"
+ },
+ {
+  "test": "4-column grid",
+  "viewport": "375x812 Small mobile",
+  "expected": "4 grid columns",
+  "actual": "74.75px 74.75px 74.75px 74.75px",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar hidden, hamburger visible",
+  "viewport": "375x812 Small mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer opens inside viewport with backdrop",
+  "viewport": "375x812 Small mobile",
+  "expected": "drawer width<=vw, backdrop visible, focus in drawer",
+  "actual": "{'l': 0, 'w': 280}",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer: touch targets >= 44px",
+  "viewport": "375x812 Small mobile",
+  "expected": "nav links height>=44",
+  "actual": "44",
+  "result": "PASS"
+ },
+ {
+  "test": "Escape closes drawer",
+  "viewport": "375x812 Small mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Backdrop click closes drawer",
+  "viewport": "375x812 Small mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Close button closes drawer",
+  "viewport": "375x812 Small mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer link navigates to mobile/tablet-sized content and closes drawer",
+  "viewport": "375x812 Small mobile",
+  "expected": "Analytics shown, drawer closed, no overflow",
+  "actual": "Analytics",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"overview\" has no overflow",
+  "viewport": "375x812 Small mobile",
+  "expected": "no horizontal overflow",
+  "actual": "375",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"analytics\" has no overflow",
+  "viewport": "375x812 Small mobile",
+  "expected": "no horizontal overflow",
+  "actual": "375",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"customers\" has no overflow",
+  "viewport": "375x812 Small mobile",
+  "expected": "no horizontal overflow",
+  "actual": "375",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"products\" has no overflow",
+  "viewport": "375x812 Small mobile",
+  "expected": "no horizontal overflow",
+  "actual": "375",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"transactions\" has no overflow",
+  "viewport": "375x812 Small mobile",
+  "expected": "no horizontal overflow",
+  "actual": "375",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"reports\" has no overflow",
+  "viewport": "375x812 Small mobile",
+  "expected": "no horizontal overflow",
+  "actual": "375",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"settings\" has no overflow",
+  "viewport": "375x812 Small mobile",
+  "expected": "no horizontal overflow",
+  "actual": "375",
+  "result": "PASS"
+ },
+ {
+  "test": "Filter panel fits viewport; Apply visible",
+  "viewport": "375x812 Small mobile",
+  "expected": "panel within viewport, Apply button visible",
+  "actual": "{'l': 0, 'r': 375}",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) dashboard",
+  "viewport": "375x812 Small mobile",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) filter dialog",
+  "viewport": "375x812 Small mobile",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during run",
+  "viewport": "375x812 Small mobile",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Dashboard loads, no console errors",
+  "viewport": "360x800 Compact mobile",
+  "expected": "KPIs render, 0 console errors",
+  "actual": "kpis=4 errors=[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No horizontal overflow",
+  "viewport": "360x800 Compact mobile",
+  "expected": "scrollWidth <= viewport",
+  "actual": "scrollWidth=360",
+  "result": "PASS"
+ },
+ {
+  "test": "No element extends outside viewport",
+  "viewport": "360x800 Compact mobile",
+  "expected": "all visible elements within 0..width",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No clipped text",
+  "viewport": "360x800 Compact mobile",
+  "expected": "no text element with hidden overflow",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No overlapping cards",
+  "viewport": "360x800 Compact mobile",
+  "expected": "sibling cards do not intersect",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts fit inside their cards",
+  "viewport": "360x800 Compact mobile",
+  "expected": "svg within card",
+  "actual": "0",
+  "result": "PASS"
+ },
+ {
+  "test": "Text readable (>=11px) and buttons visible",
+  "viewport": "360x800 Compact mobile",
+  "expected": "min font 11px; buttons inside viewport",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Quick Insights visible",
+  "viewport": "360x800 Compact mobile",
+  "expected": "Quick insights card visible with items",
+  "actual": "3",
+  "result": "PASS"
+ },
+ {
+  "test": "Recent transactions kept as separate section",
+  "viewport": "360x800 Compact mobile",
+  "expected": "visible with rows",
+  "actual": "6",
+  "result": "PASS"
+ },
+ {
+  "test": "4-column grid",
+  "viewport": "360x800 Compact mobile",
+  "expected": "4 grid columns",
+  "actual": "71px 71px 71px 71px",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar hidden, hamburger visible",
+  "viewport": "360x800 Compact mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer opens inside viewport with backdrop",
+  "viewport": "360x800 Compact mobile",
+  "expected": "drawer width<=vw, backdrop visible, focus in drawer",
+  "actual": "{'l': 0, 'w': 280}",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer: touch targets >= 44px",
+  "viewport": "360x800 Compact mobile",
+  "expected": "nav links height>=44",
+  "actual": "44",
+  "result": "PASS"
+ },
+ {
+  "test": "Escape closes drawer",
+  "viewport": "360x800 Compact mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Backdrop click closes drawer",
+  "viewport": "360x800 Compact mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Close button closes drawer",
+  "viewport": "360x800 Compact mobile",
+  "expected": "drawer closed",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Drawer link navigates to mobile/tablet-sized content and closes drawer",
+  "viewport": "360x800 Compact mobile",
+  "expected": "Analytics shown, drawer closed, no overflow",
+  "actual": "Analytics",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"overview\" has no overflow",
+  "viewport": "360x800 Compact mobile",
+  "expected": "no horizontal overflow",
+  "actual": "360",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"analytics\" has no overflow",
+  "viewport": "360x800 Compact mobile",
+  "expected": "no horizontal overflow",
+  "actual": "360",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"customers\" has no overflow",
+  "viewport": "360x800 Compact mobile",
+  "expected": "no horizontal overflow",
+  "actual": "360",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"products\" has no overflow",
+  "viewport": "360x800 Compact mobile",
+  "expected": "no horizontal overflow",
+  "actual": "360",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"transactions\" has no overflow",
+  "viewport": "360x800 Compact mobile",
+  "expected": "no horizontal overflow",
+  "actual": "360",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"reports\" has no overflow",
+  "viewport": "360x800 Compact mobile",
+  "expected": "no horizontal overflow",
+  "actual": "360",
+  "result": "PASS"
+ },
+ {
+  "test": "View \"settings\" has no overflow",
+  "viewport": "360x800 Compact mobile",
+  "expected": "no horizontal overflow",
+  "actual": "360",
+  "result": "PASS"
+ },
+ {
+  "test": "Filter panel fits viewport; Apply visible",
+  "viewport": "360x800 Compact mobile",
+  "expected": "panel within viewport, Apply button visible",
+  "actual": "{'l': 0, 'r': 360}",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) dashboard",
+  "viewport": "360x800 Compact mobile",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Accessibility (axe-core) filter dialog",
+  "viewport": "360x800 Compact mobile",
+  "expected": "0 violations",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during run",
+  "viewport": "360x800 Compact mobile",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar navigation \u2192 Overview",
+  "viewport": "1440x900 Desktop",
+  "expected": "hash, heading, aria-current update",
+  "actual": "title=Overview current=\u2302\nOverview",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar navigation \u2192 Analytics",
+  "viewport": "1440x900 Desktop",
+  "expected": "hash, heading, aria-current update",
+  "actual": "title=Analytics current=\u25a6\nAnalytics",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar navigation \u2192 Customers",
+  "viewport": "1440x900 Desktop",
+  "expected": "hash, heading, aria-current update",
+  "actual": "title=Customers current=\u25c9\nCustomers",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar navigation \u2192 Products",
+  "viewport": "1440x900 Desktop",
+  "expected": "hash, heading, aria-current update",
+  "actual": "title=Products current=\u25c7\nProducts",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar navigation \u2192 Transactions",
+  "viewport": "1440x900 Desktop",
+  "expected": "hash, heading, aria-current update",
+  "actual": "title=Transactions current=\u21c4\nTransactions",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar navigation \u2192 Reports",
+  "viewport": "1440x900 Desktop",
+  "expected": "hash, heading, aria-current update",
+  "actual": "title=Reports current=\u25a4\nReports",
+  "result": "PASS"
+ },
+ {
+  "test": "Sidebar navigation \u2192 Settings",
+  "viewport": "1440x900 Desktop",
+  "expected": "hash, heading, aria-current update",
+  "actual": "title=Settings current=\u2699\nSettings",
+  "result": "PASS"
+ },
+ {
+  "test": "Skip link is first Tab stop; focus ring visible",
+  "viewport": "1440x900 Desktop",
+  "expected": "skip link focused with outline",
+  "actual": "[True, 'solid']",
+  "result": "PASS"
+ },
+ {
+  "test": "All six filters open and show values",
+  "viewport": "1440x900 Desktop",
+  "expected": "date,region,country,channel,status,segment visible",
+  "actual": "['date', 'region', 'country', 'channel', 'status', 'segment']",
+  "result": "PASS"
+ },
+ {
+  "test": "Select and deselect values with selected counts",
+  "viewport": "1440x900 Desktop",
+  "expected": "(1 selected) then (All)",
+  "actual": "('(1 selected)', '(All)')",
+  "result": "PASS"
+ },
+ {
+  "test": "Country search narrows options",
+  "viewport": "1440x900 Desktop",
+  "expected": "1 visible option for \"ind\"",
+  "actual": "1",
+  "result": "PASS"
+ },
+ {
+  "test": "Apply updates KPIs, results, chip, badge and chart (chart total = KPI)",
+  "viewport": "1440x900 Desktop",
+  "expected": "all update consistently",
+  "actual": "n 184->53, kpi $38,179->$10,356, chip=1, badge=1, chartSum=10356",
+  "result": "PASS"
+ },
+ {
+  "test": "Table rows are all in the filtered selection",
+  "viewport": "1440x900 Desktop",
+  "expected": "recent rows exist",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Repeated Apply is idempotent",
+  "viewport": "1440x900 Desktop",
+  "expected": "same results",
+  "actual": "53",
+  "result": "PASS"
+ },
+ {
+  "test": "Filters persist when switching views",
+  "viewport": "1440x900 Desktop",
+  "expected": "results unchanged on Analytics",
+  "actual": "53",
+  "result": "PASS"
+ },
+ {
+  "test": "Reset all restores defaults",
+  "viewport": "1440x900 Desktop",
+  "expected": "KPI, count, chips restored",
+  "actual": "$38,179 184",
+  "result": "PASS"
+ },
+ {
+  "test": "Invalid date range rejected with message",
+  "viewport": "1440x900 Desktop",
+  "expected": "error shown, panel stays open, data unchanged",
+  "actual": "Start date cannot be after the end date.",
+  "result": "PASS"
+ },
+ {
+  "test": "Missing dates rejected",
+  "viewport": "1440x900 Desktop",
+  "expected": "error shown",
+  "actual": "Choose both a start date and an end date.",
+  "result": "PASS"
+ },
+ {
+  "test": "Valid custom range applies",
+  "viewport": "1440x900 Desktop",
+  "expected": "subtitle shows range, fewer rows",
+  "actual": "Custom date range \u00b7 Nov 1, 2026 \u2013 Nov 7, 2026",
+  "result": "PASS"
+ },
+ {
+  "test": "Conflicting filters \u2192 empty state",
+  "viewport": "1440x900 Desktop",
+  "expected": "0 results, empty messages",
+  "actual": "Showing 0 transactions",
+  "result": "PASS"
+ },
+ {
+  "test": "Each of the six filters works independently",
+  "viewport": "1440x900 Desktop",
+  "expected": "each narrows below baseline",
+  "actual": "{'region': 33, 'country': 43, 'channel': 52, 'status': 15, 'segment': 30, 'date': 44}",
+  "result": "PASS"
+ },
+ {
+  "test": "Filters work together",
+  "viewport": "1440x900 Desktop",
+  "expected": "combined results consistent (chart = KPI)",
+  "actual": "48 $11,545",
+  "result": "PASS"
+ },
+ {
+  "test": "Daily vs Weekly toggle changes real data",
+  "viewport": "1440x900 Desktop",
+  "expected": "30 daily points, 5 weekly, equal totals, aria-pressed",
+  "actual": "30 / 5 totals 38179 38179",
+  "result": "PASS"
+ },
+ {
+  "test": "Weekly \u2192 Daily returns",
+  "viewport": "1440x900 Desktop",
+  "expected": "30 points",
+  "actual": "30",
+  "result": "PASS"
+ },
+ {
+  "test": "Tooltips show each point's own date/value/comparison",
+  "viewport": "1440x900 Desktop",
+  "expected": "different, accurate text per point",
+  "actual": "[('Nov 9, 2026', 'Nov 9, 2026\\n$1,014 \u00b7 6 orders\\n\u2193 51.7% vs previous day'), ('Nov 16, 2026', 'Nov 16, 2026\\n$760 \u00b7 4 orders\\n\u2193 34.8% vs previous day')]",
+  "result": "PASS"
+ },
+ {
+  "test": "Keyboard: arrows move, Enter selects, tooltip + summary",
+  "viewport": "1440x900 Desktop",
+  "expected": "third point = Nov 9, 2026",
+  "actual": "('Nov 9, 2026', True, 'true', 'Selected Nov 9, 2026: $1,014 \u00b7 6 orders \u00b7 \u2193 51.7% vs previous day')",
+  "result": "PASS"
+ },
+ {
+  "test": "Tooltip stays inside chart on last point",
+  "viewport": "1440x900 Desktop",
+  "expected": "not clipped",
+  "actual": "[True, True, True]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts respond to filters",
+  "viewport": "1440x900 Desktop",
+  "expected": "bar values change & total = KPI",
+  "actual": "6838 $6,838",
+  "result": "PASS"
+ },
+ {
+  "test": "Single data point renders",
+  "viewport": "1440x900 Desktop",
+  "expected": "1 bar + tooltip",
+  "actual": "1",
+  "result": "PASS"
+ },
+ {
+  "test": "KPI drill-in opens metric detail",
+  "viewport": "1440x900 Desktop",
+  "expected": "Net revenue details with chart",
+  "actual": "Net revenue details",
+  "result": "PASS"
+ },
+ {
+  "test": "View all \u2192 Transactions",
+  "viewport": "1440x900 Desktop",
+  "expected": "100 rows shown",
+  "actual": "100",
+  "result": "PASS"
+ },
+ {
+  "test": "Settings default range drives Reset",
+  "viewport": "1440x900 Desktop",
+  "expected": "preset = Last 90 days",
+  "actual": "Last 90 days \u00b7 Sep 8, 2026 \u2013 Dec 6, 2026",
+  "result": "PASS"
+ },
+ {
+  "test": "Export CSV downloads filtered rows",
+  "viewport": "1440x900 Desktop",
+  "expected": "rows = result count",
+  "actual": "rows=184 count=184",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during functional run",
+  "viewport": "1440x900 Desktop",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Skip link is first Tab stop; focus ring visible",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "skip link focused with outline",
+  "actual": "[True, 'solid']",
+  "result": "PASS"
+ },
+ {
+  "test": "All six filters open and show values",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "date,region,country,channel,status,segment visible",
+  "actual": "['date', 'region', 'country', 'channel', 'status', 'segment']",
+  "result": "PASS"
+ },
+ {
+  "test": "Select and deselect values with selected counts",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "(1 selected) then (All)",
+  "actual": "('(1 selected)', '(All)')",
+  "result": "PASS"
+ },
+ {
+  "test": "Country search narrows options",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "1 visible option for \"ind\"",
+  "actual": "1",
+  "result": "PASS"
+ },
+ {
+  "test": "Apply updates KPIs, results, chip, badge and chart (chart total = KPI)",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "all update consistently",
+  "actual": "n 184->53, kpi $38,179->$10,356, chip=1, badge=1, chartSum=10356",
+  "result": "PASS"
+ },
+ {
+  "test": "Table rows are all in the filtered selection",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "recent rows exist",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Repeated Apply is idempotent",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "same results",
+  "actual": "53",
+  "result": "PASS"
+ },
+ {
+  "test": "Filters persist when switching views",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "results unchanged on Analytics",
+  "actual": "53",
+  "result": "PASS"
+ },
+ {
+  "test": "Reset all restores defaults",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "KPI, count, chips restored",
+  "actual": "$38,179 184",
+  "result": "PASS"
+ },
+ {
+  "test": "Invalid date range rejected with message",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "error shown, panel stays open, data unchanged",
+  "actual": "Start date cannot be after the end date.",
+  "result": "PASS"
+ },
+ {
+  "test": "Missing dates rejected",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "error shown",
+  "actual": "Choose both a start date and an end date.",
+  "result": "PASS"
+ },
+ {
+  "test": "Valid custom range applies",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "subtitle shows range, fewer rows",
+  "actual": "Custom date range \u00b7 Nov 1, 2026 \u2013 Nov 7, 2026",
+  "result": "PASS"
+ },
+ {
+  "test": "Conflicting filters \u2192 empty state",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "0 results, empty messages",
+  "actual": "Showing 0 transactions",
+  "result": "PASS"
+ },
+ {
+  "test": "Each of the six filters works independently",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "each narrows below baseline",
+  "actual": "{'region': 33, 'country': 43, 'channel': 52, 'status': 15, 'segment': 30, 'date': 44}",
+  "result": "PASS"
+ },
+ {
+  "test": "Filters work together",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "combined results consistent (chart = KPI)",
+  "actual": "48 $11,545",
+  "result": "PASS"
+ },
+ {
+  "test": "Daily vs Weekly toggle changes real data",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "30 daily points, 5 weekly, equal totals, aria-pressed",
+  "actual": "30 / 5 totals 38179 38179",
+  "result": "PASS"
+ },
+ {
+  "test": "Weekly \u2192 Daily returns",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "30 points",
+  "actual": "30",
+  "result": "PASS"
+ },
+ {
+  "test": "Tooltips show each point's own date/value/comparison",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "different, accurate text per point",
+  "actual": "[('Nov 9, 2026', 'Nov 9, 2026\\n$1,014 \u00b7 6 orders\\n\u2193 51.7% vs previous day'), ('Nov 16, 2026', 'Nov 16, 2026\\n$760 \u00b7 4 orders\\n\u2193 34.8% vs previous day')]",
+  "result": "PASS"
+ },
+ {
+  "test": "Keyboard: arrows move, Enter selects, tooltip + summary",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "third point = Nov 9, 2026",
+  "actual": "('Nov 9, 2026', True, 'true', 'Selected Nov 9, 2026: $1,014 \u00b7 6 orders \u00b7 \u2193 51.7% vs previous day')",
+  "result": "PASS"
+ },
+ {
+  "test": "Tooltip stays inside chart on last point",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "not clipped",
+  "actual": "[True, True, True]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts respond to filters",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "bar values change & total = KPI",
+  "actual": "6838 $6,838",
+  "result": "PASS"
+ },
+ {
+  "test": "Single data point renders",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "1 bar + tooltip",
+  "actual": "1",
+  "result": "PASS"
+ },
+ {
+  "test": "KPI drill-in opens metric detail",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "Net revenue details with chart",
+  "actual": "Net revenue details",
+  "result": "PASS"
+ },
+ {
+  "test": "View all \u2192 Transactions",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "100 rows shown",
+  "actual": "100",
+  "result": "PASS"
+ },
+ {
+  "test": "Settings default range drives Reset",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "preset = Last 90 days",
+  "actual": "Last 90 days \u00b7 Sep 8, 2026 \u2013 Dec 6, 2026",
+  "result": "PASS"
+ },
+ {
+  "test": "Export CSV downloads filtered rows",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "rows = result count",
+  "actual": "rows=184 count=184",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during functional run",
+  "viewport": "768x1024 Tablet portrait",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ },
+ {
+  "test": "Skip link is first Tab stop; focus ring visible",
+  "viewport": "390x844 Standard mobile",
+  "expected": "skip link focused with outline",
+  "actual": "[True, 'solid']",
+  "result": "PASS"
+ },
+ {
+  "test": "All six filters open and show values",
+  "viewport": "390x844 Standard mobile",
+  "expected": "date,region,country,channel,status,segment visible",
+  "actual": "['date', 'region', 'country', 'channel', 'status', 'segment']",
+  "result": "PASS"
+ },
+ {
+  "test": "Select and deselect values with selected counts",
+  "viewport": "390x844 Standard mobile",
+  "expected": "(1 selected) then (All)",
+  "actual": "('(1 selected)', '(All)')",
+  "result": "PASS"
+ },
+ {
+  "test": "Country search narrows options",
+  "viewport": "390x844 Standard mobile",
+  "expected": "1 visible option for \"ind\"",
+  "actual": "1",
+  "result": "PASS"
+ },
+ {
+  "test": "Apply updates KPIs, results, chip, badge and chart (chart total = KPI)",
+  "viewport": "390x844 Standard mobile",
+  "expected": "all update consistently",
+  "actual": "n 184->53, kpi $38,179->$10,356, chip=1, badge=1, chartSum=10356",
+  "result": "PASS"
+ },
+ {
+  "test": "Table rows are all in the filtered selection",
+  "viewport": "390x844 Standard mobile",
+  "expected": "recent rows exist",
+  "actual": "ok",
+  "result": "PASS"
+ },
+ {
+  "test": "Repeated Apply is idempotent",
+  "viewport": "390x844 Standard mobile",
+  "expected": "same results",
+  "actual": "53",
+  "result": "PASS"
+ },
+ {
+  "test": "Filters persist when switching views",
+  "viewport": "390x844 Standard mobile",
+  "expected": "results unchanged on Analytics",
+  "actual": "53",
+  "result": "PASS"
+ },
+ {
+  "test": "Reset all restores defaults",
+  "viewport": "390x844 Standard mobile",
+  "expected": "KPI, count, chips restored",
+  "actual": "$38,179 184",
+  "result": "PASS"
+ },
+ {
+  "test": "Invalid date range rejected with message",
+  "viewport": "390x844 Standard mobile",
+  "expected": "error shown, panel stays open, data unchanged",
+  "actual": "Start date cannot be after the end date.",
+  "result": "PASS"
+ },
+ {
+  "test": "Missing dates rejected",
+  "viewport": "390x844 Standard mobile",
+  "expected": "error shown",
+  "actual": "Choose both a start date and an end date.",
+  "result": "PASS"
+ },
+ {
+  "test": "Valid custom range applies",
+  "viewport": "390x844 Standard mobile",
+  "expected": "subtitle shows range, fewer rows",
+  "actual": "Custom date range \u00b7 Nov 1, 2026 \u2013 Nov 7, 2026",
+  "result": "PASS"
+ },
+ {
+  "test": "Conflicting filters \u2192 empty state",
+  "viewport": "390x844 Standard mobile",
+  "expected": "0 results, empty messages",
+  "actual": "Showing 0 transactions",
+  "result": "PASS"
+ },
+ {
+  "test": "Each of the six filters works independently",
+  "viewport": "390x844 Standard mobile",
+  "expected": "each narrows below baseline",
+  "actual": "{'region': 33, 'country': 43, 'channel': 52, 'status': 15, 'segment': 30, 'date': 44}",
+  "result": "PASS"
+ },
+ {
+  "test": "Filters work together",
+  "viewport": "390x844 Standard mobile",
+  "expected": "combined results consistent (chart = KPI)",
+  "actual": "48 $11,545",
+  "result": "PASS"
+ },
+ {
+  "test": "Daily vs Weekly toggle changes real data",
+  "viewport": "390x844 Standard mobile",
+  "expected": "30 daily points, 5 weekly, equal totals, aria-pressed",
+  "actual": "30 / 5 totals 38179 38179",
+  "result": "PASS"
+ },
+ {
+  "test": "Weekly \u2192 Daily returns",
+  "viewport": "390x844 Standard mobile",
+  "expected": "30 points",
+  "actual": "30",
+  "result": "PASS"
+ },
+ {
+  "test": "Tooltips show each point's own date/value/comparison",
+  "viewport": "390x844 Standard mobile",
+  "expected": "different, accurate text per point",
+  "actual": "[('Nov 9, 2026', 'Nov 9, 2026\\n$1,014 \u00b7 6 orders\\n\u2193 51.7% vs previous day'), ('Nov 16, 2026', 'Nov 16, 2026\\n$760 \u00b7 4 orders\\n\u2193 34.8% vs previous day')]",
+  "result": "PASS"
+ },
+ {
+  "test": "Keyboard: arrows move, Enter selects, tooltip + summary",
+  "viewport": "390x844 Standard mobile",
+  "expected": "third point = Nov 9, 2026",
+  "actual": "('Nov 9, 2026', True, 'true', 'Selected Nov 9, 2026: $1,014 \u00b7 6 orders \u00b7 \u2193 51.7% vs previous day')",
+  "result": "PASS"
+ },
+ {
+  "test": "Tooltip stays inside chart on last point",
+  "viewport": "390x844 Standard mobile",
+  "expected": "not clipped",
+  "actual": "[True, True, True]",
+  "result": "PASS"
+ },
+ {
+  "test": "Charts respond to filters",
+  "viewport": "390x844 Standard mobile",
+  "expected": "bar values change & total = KPI",
+  "actual": "6838 $6,838",
+  "result": "PASS"
+ },
+ {
+  "test": "Single data point renders",
+  "viewport": "390x844 Standard mobile",
+  "expected": "1 bar + tooltip",
+  "actual": "1",
+  "result": "PASS"
+ },
+ {
+  "test": "KPI drill-in opens metric detail",
+  "viewport": "390x844 Standard mobile",
+  "expected": "Net revenue details with chart",
+  "actual": "Net revenue details",
+  "result": "PASS"
+ },
+ {
+  "test": "View all \u2192 Transactions",
+  "viewport": "390x844 Standard mobile",
+  "expected": "100 rows shown",
+  "actual": "100",
+  "result": "PASS"
+ },
+ {
+  "test": "Settings default range drives Reset",
+  "viewport": "390x844 Standard mobile",
+  "expected": "preset = Last 90 days",
+  "actual": "Last 90 days \u00b7 Sep 8, 2026 \u2013 Dec 6, 2026",
+  "result": "PASS"
+ },
+ {
+  "test": "Export CSV downloads filtered rows",
+  "viewport": "390x844 Standard mobile",
+  "expected": "rows = result count",
+  "actual": "rows=184 count=184",
+  "result": "PASS"
+ },
+ {
+  "test": "No console errors during functional run",
+  "viewport": "390x844 Standard mobile",
+  "expected": "0 errors",
+  "actual": "[]",
+  "result": "PASS"
+ }
+]

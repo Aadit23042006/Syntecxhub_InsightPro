@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment files (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Python (browser test runner)
+__pycache__/
+*.pyc
+
+# Test artifacts
+coverage/
+test-results/
+playwright-report/
+
+# Archives
+*.zip
