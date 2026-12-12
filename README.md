@@ -9,7 +9,7 @@
 | Resource | Link |
 | --- | --- |
 | GitHub Repository | https://github.com/Aadit23042006/Syntecxhub_InsightPro |
-| Figma Design | https://www.figma.com/design/aZ7zqsHPAvAiMgtXSGegK0/Untitled?node-id=0-1&t=2cf2tCpBW1yqUJJ5-1 |
+| Figma Design | https://www.figma.com/design/aZ7zqsHPAvAiMgtXSGegK0/InsightPro-%E2%80%93-Business-Analytics-Dashboard?node-id=0-1&t=zIxKsp4eYV9x4fYq-0 |
 | Demo Video | https://drive.google.com/file/d/1OxMg7wrxGVWnvHNSh7H-9mte3BX8sKGT/view?usp=sharing |
 
 ## Problem Statement
